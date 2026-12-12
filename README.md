@@ -11,6 +11,7 @@ You can also [explore Scapy topics](https://github.com/topics/scapy) on GitHub!
 ## Contents
 
 - [Tools](#tools)
+- [Articles](#articles)
 - [Exploits](#exploits)
 
 ## Tools
@@ -71,6 +72,12 @@ Misc
 - [sshame](https://github.com/HynekPetrak/sshame) - Tool to brute force SSH public-key authentication.
 - [TIDoS Framework](https://github.com/0xInfection/TIDoS-Framework) - The Offensive Manual Web Application Penetration Testing Framework.
 - [h2spacex](https://github.com/nxenon/h2spacex) - HTTP/2 low level library based on Scapy which can be used for Single Packet Attack (Race Condition on H2).
+
+## Articles
+
+Practical articles and tutorials about using Scapy.
+
+- [Scapy Python: Packet Crafting, Sniffing e ARP Spoofing](https://hackita.it/articoli/scapy/) (Italian) - A hands-on tutorial covering installation, packet crafting, BPF-filtered sniffing, SYN scans, PCAP analysis, and ARP spoofing in an isolated lab.
 
 ## Exploits
 
